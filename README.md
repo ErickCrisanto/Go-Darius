@@ -2,8 +2,6 @@
 
 App educativa gamificada para niños de 3 a 8 años, pensada para apoyar el desarrollo del habla, la lectura, las matemáticas y el inglés.
 
-✨ Todo en un solo archivo HTML, sin cuentas ni servidores.
-
 ## Mundos
 - 😊 Emociones y frases para comunicarse
 - ☀️ Contar el día · 📚 26 cuentos con preguntas de comprensión
